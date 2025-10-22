@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+langchain-openai
+langchain-experimental  # For pandas agent
+python-dotenv
